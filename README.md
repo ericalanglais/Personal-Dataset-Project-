@@ -15,7 +15,7 @@ rates compared to their expected, while counties like Putnam and Rockland seemed
 with median income is a question that lead me to do additional analysis, which I will upload at for the final submission! Along with the county difference, I noticed two different "groupings", 
 so I plotted the same information with the colors being the specific conditions instead.
 &nbsp;
-![All Prevention Quality Indicator Values.png](All Prevention Quality Indicator Values.png)
+![All_Prevention_Quality_Index](All_Prevention_Quality_Index)
 &nbsp;
 Because of the number of unique conditions, as well as the length of their names, this graph was messy. However, what I took away was that most of the points on the right forming a clump were
 composite scores, which made sense that these numbers would be higher because they compiled, for example, all rates for chronic conditions. 
